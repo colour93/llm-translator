@@ -1,0 +1,14 @@
+{
+  "name": "@loc/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "loc": "src/index.ts"
+  },
+  "scripts": {
+    "start": "bun src/index.ts"
+  },
+  "dependencies": {
+    "@loc/sdk": "workspace:*"
+  }
+}

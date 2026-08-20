@@ -1,0 +1,23 @@
+{
+  "name": "llm-translator",
+  "version": "0.1.0",
+  "description": "Operate resumable LLM localization projects through a shared Skill and MCP server.",
+  "author": {
+    "name": "llm-translator contributors"
+  },
+  "keywords": ["localization", "translation", "mcp", "game-development"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "llm-translator",
+    "shortDescription": "可恢复的 LLM 游戏本地化工作流",
+    "longDescription": "通过共享 Skill 与 MCP Server 操作本地化项目、批量翻译任务、校验和导出。",
+    "developerName": "llm-translator contributors",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": [
+      "使用 llm-translator 检查现有项目并继续未完成的翻译任务。",
+      "使用 llm-translator 创建、执行并校验一个本地化任务。"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "llm-translator",
+  "version": "0.1.0",
+  "description": "Operate resumable LLM localization projects through a shared Skill and MCP server.",
+  "author": {
+    "name": "llm-translator contributors"
+  },
+  "keywords": ["localization", "translation", "mcp", "game-development"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

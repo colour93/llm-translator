@@ -1,0 +1,11 @@
+{
+  "name": "@loc/engine",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "@loc/core": "workspace:*",
+    "@loc/database": "workspace:*",
+    "@loc/provider-openai": "workspace:*"
+  }
+}

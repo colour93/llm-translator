@@ -1,0 +1,13 @@
+{
+  "name": "@llm-translator/mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "bun src/index.ts"
+  },
+  "dependencies": {
+    "@loc/sdk": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.17.5",
+    "zod": "^4.1.5"
+  }
+}

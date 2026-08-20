@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "llm-translator": {
+      "command": "bun",
+      "args": ["run", "apps/mcp/src/index.ts"],
+      "cwd": ".",
+      "env": {
+        "LOC_ENDPOINT": "http://127.0.0.1:4317"
+      }
+    }
+  }
+}

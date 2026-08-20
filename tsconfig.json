@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@loc/core": ["packages/core/src/index.ts"],
+      "@loc/shared": ["packages/shared/src/index.ts"],
+      "@loc/resource-json": ["packages/resource-json/src/index.ts"],
+      "@loc/provider-openai": ["packages/provider-openai/src/index.ts"],
+      "@loc/database": ["packages/database/src/index.ts"],
+      "@loc/engine": ["packages/engine/src/index.ts"],
+      "@loc/sdk": ["packages/sdk/src/index.ts"],
+      "@/*": ["apps/web/src/*"]
+    }
+  },
+  "include": ["apps/**/*.ts", "apps/**/*.tsx", "packages/**/*.ts", "packages/**/*.tsx"]
+}
